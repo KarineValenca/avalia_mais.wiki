@@ -7,7 +7,7 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 [Backlogs](https://github.com)
 * [Sprint 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
-* [Sprint 1](https://github.com)
-* [Sprint 2](https://github.com)
-* [Sprint 3](https://github.com)
-* [Sprint 4](https://github.com)
+* [Sprint 1](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-1)
+* [Sprint 2](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-2)
+* [Sprint 3](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-3)
+* [Sprint 4](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-4)
