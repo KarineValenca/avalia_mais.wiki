@@ -1,9 +1,9 @@
-### Objetivos
+### Objetivos - Scrum
 
-### Historias
+### Historias - PO
 ![Historias](http://lappis.unb.br/redmine/attachments/download/4171/HISTORIAS.png)
 
-### Papéis
+### Papéis - Scrum
 | Nome       | Papel |
 |------------|--------|
 | Rafael | Scrum Master    |
@@ -11,20 +11,20 @@
 | Karine | Project Tracker    |
 | Murilo | Product Manager    |
 
-### Pareamento
+### Pareamento - Scrum
 * Vitor e Thiago
 * Júlio e Gesiel
 * Murilo e Henrique
 * Karine e Lucas
 
-### Quadro de conhecimento
+### Quadro de conhecimento - Scrum
 
-### Custos
+### Custos - PM
 
-### Velocity
+### Velocity - PM
 
-### BurnDown
+### BurnDown - PM
 
-### Cobertura
+### Cobertura - Tracker
 
-### Retrospectiva
+### Retrospectiva - Scrum
