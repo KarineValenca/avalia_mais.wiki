@@ -5,6 +5,8 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 [Planejamento da Release](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
 
+[[Acompanhamento da Release]]
+
 [Backlogs](https://github.com)
 * [Sprint 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
 * [Sprint 1](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-1)
