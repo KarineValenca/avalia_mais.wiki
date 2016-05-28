@@ -16,3 +16,14 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 ## Cerimônias
 
 ## Custo
+### Variáveis para custo planejado
+
+| Variável | Valor |
+| ----- | ----- |
+| Custo da hora por aluno | R$ 15,30 |
+| Tamanho do time (GPP + MDS) | 10 |
+| Total de dias a serem trabalhados | 35 |
+| Horas por dia por pessoa | 2 |
+| Custo de Aquisições | ??? |
+| Custo de Recursos Humanos | R$ 10.710,00 |
+| BAC | R$ 10.710,00 + ??? |
