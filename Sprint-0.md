@@ -28,4 +28,7 @@
 ### Cobertura - Tracker
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
 
+### Análise Estática - Tracker
+![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
+
 ### Retrospectiva - Scrum
