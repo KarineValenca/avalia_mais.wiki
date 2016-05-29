@@ -26,5 +26,6 @@
 ### BurnDown - PM
 
 ### Cobertura - Tracker
+![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
 
 ### Retrospectiva - Scrum
