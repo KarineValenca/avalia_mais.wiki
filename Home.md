@@ -2,10 +2,11 @@
 
 O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamações e avaliações dos consumidores brasileiros em uma aplicação web. Nesta, o usuário poderá avaliar empresas e registrar a sua para ver a visibilidade dela no mercado pelos seus clientes. Haverá também a possibilidade de encontrar soluções aos problemas mais comuns de cada empresa, e poder consultar um FAQ. Abaixo está explícito todo os componentes de gerência e desenvolvimento do projeto.
 
+[Wiki Release 01](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
 
-[Planejamento da Release](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
+[Planejamento da Release 02](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
 
-[[Acompanhamento da Release]]
+[[Acompanhamento da Release 02]]
 
 [Backlogs](https://github.com)
 * [Sprint 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
