@@ -4,7 +4,7 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 [Wiki Release 01](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
 
-Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantida dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
+Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
 
 [Planejamento da Release 02](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
 
