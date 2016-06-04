@@ -1,20 +1,39 @@
-### Objetivos
+### Objetivos 
 
-### Historias
-![Histórias](http://lappis.unb.br/redmine/attachments/download/4180/backlog_sprint_1.png)
+A sprint 0 teve como objetivo conhecer a produtividade do time, visto que um time a mais seria adicionado ao pareamento (GPP). Para tal, foi super estimado os pontos planejados para a sprint 0, com a visão clara de que não seria realizado tudo, e com isso, teríamos o velocity real, pois todo o esforço seria calcado para a queima dos pontos planejados.
 
-### Papéis
+As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Criar Enquete, Visualizar Ranking, Solicitar Vínculo.**
 
-### Pareamento
 
-### Quadro de conhecimento
+### Historias - PO
+![Historias](http://lappis.unb.br/redmine/attachments/download/4179/backlog_sprint_0.png)
 
-### Custos
+### Papéis - Scrum
+| Nome       | Papel |
+|------------|--------|
+| Rafael | Scrum Master    |
+| Iago | Product Owner    |
+| Karine | Project Tracker    |
+| Murilo | Product Manager    |
 
-### Velocity
+### Pareamento - Scrum
+* Vitor e Thiago
+* Júlio e Gesiel
+* Murilo e Henrique
+* Karine e Lucas
 
-### BurnDown
+### Quadro de conhecimento - Scrum
 
-### Cobertura
+### Custos - PM
 
-### Retrospectiva
+### Velocity - PM
+
+### BurnDown - PM
+
+### Cobertura - Tracker
+![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
+
+### Análise Estática - Tracker
+![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
+
+### Retrospectiva - Scrum
