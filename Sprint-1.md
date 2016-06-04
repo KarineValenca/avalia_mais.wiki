@@ -12,6 +12,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 | Karine | Product Owner    |
 | Rafael | Project Tracker    |
 |Iago | Product Manager    |
+| MDS | developers |
 
 ### Pareamento - Scrum
 * Júlio e Rafael
