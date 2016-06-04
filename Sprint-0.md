@@ -1,7 +1,7 @@
 ### Objetivos - Scrum
 
 ### Historias - PO
-![Historias](http://lappis.unb.br/redmine/attachments/download/4171/HISTORIAS.png)
+![Historias](http://lappis.unb.br/redmine/attachments/download/4179/backlog_sprint_0.png)
 
 ### Papéis - Scrum
 | Nome       | Papel |
