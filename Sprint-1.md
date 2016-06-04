@@ -27,10 +27,8 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 ### Custos - PM
 
 ### Velocity - PM
-![Velocity](http://lappis.unb.br/redmine/attachments/download/4183/velocity_sp0.png)
 
 ### BurnDown - PM
-![Burndown](http://lappis.unb.br/redmine/attachments/download/4182/burndown_sp0.png)
 
 ### Cobertura - Tracker
 ![Cobertura]()
