@@ -15,6 +15,7 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 | Iago | Product Owner    |
 | Karine | Project Tracker    |
 | Murilo | Product Manager    |
+| MDS | developers |
 
 ### Pareamento - Scrum
 * Vitor e Thiago
