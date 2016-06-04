@@ -6,7 +6,7 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 
 
 ### Historias - PO
-![Historias](http://lappis.unb.br/redmine/attachments/download/4179/backlog_sprint_0.png)
+![Historias]()
 
 ### Papéis - Scrum
 | Nome       | Papel |
@@ -31,9 +31,9 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 ### BurnDown - PM
 
 ### Cobertura - Tracker
-![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
+![Cobertura]()
 
 ### Análise Estática - Tracker
-![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
+![Análise]()
 
 ### Retrospectiva - Scrum
