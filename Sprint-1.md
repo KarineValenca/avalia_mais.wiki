@@ -1,9 +1,6 @@
 ### Objetivos 
 
-A sprint 1 teve como objetivo conhecer a produtividade do time, visto que um time a mais seria adicionado ao pareamento (GPP). Para tal, foi super estimado os pontos planejados para a sprint 0, com a visão clara de que não seria realizado tudo, e com isso, teríamos o velocity real, pois todo o esforço seria calcado para a queima dos pontos planejados.
-
-As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Criar Enquete, Visualizar Ranking, Solicitar Vínculo.**
-
+A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na sprint 0, bem como concluir histórias planejadas para a mesma. Portanto, as histórias da feature "visualizar ranking" proposta para serem executadas na sprint 0 estão planejadas nessa sprint para que a equipe conclua a dívida de testes, além, das histórias da feature "Criar Enquete", já que na sprint 0 não tiveram a implementação concluída. Além disso, as histórias das features "Tópicos", "Enquete", "Vincular Empresa" e "Comentários" foram priorizadas para esta sprint.
 
 ### Historias - PO
 ![Historias]()
