@@ -5,10 +5,10 @@ A sprint 0 teve como objetivo conhecer a produtividade do time, visto que um tim
 As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Criar Enquete, Visualizar Ranking, Solicitar Vínculo.**
 
 
-### Historias - PO
+## Historias - PO
 ![Historias](http://lappis.unb.br/redmine/attachments/download/4179/backlog_sprint_0.png)
 
-### Papéis - Scrum
+## Papéis - Scrum
 | Nome       | Papel |
 |------------|--------|
 | Rafael | Scrum Master    |
@@ -17,26 +17,26 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 | Murilo | Product Manager    |
 | MDS | developers |
 
-### Pareamento - Scrum
+## Pareamento - Scrum
 * Vitor e Thiago
 * Júlio e Gesiel
 * Murilo e Henrique
 * Karine e Lucas
 
-### Quadro de conhecimento - Scrum
+## Quadro de conhecimento - Scrum
 
-### Custos - PM
+## Custos - PM
 
-### Velocity - PM
+## Velocity - PM
 ![Velocity](http://lappis.unb.br/redmine/attachments/download/4183/velocity_sp0.png)
 
-### BurnDown - PM
+## BurnDown - PM
 ![Burndown](http://lappis.unb.br/redmine/attachments/download/4182/burndown_sp0.png)
 
-### Cobertura - Tracker
+## Cobertura - Tracker
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
 
-### Análise Estática - Tracker
+## Análise Estática - Tracker
 ![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
 
-### Retrospectiva - Scrum
+## Retrospectiva - Scrum
