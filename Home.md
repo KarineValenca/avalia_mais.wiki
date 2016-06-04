@@ -6,7 +6,7 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
 
-###Release 02 
+##Release 02 
 [Planejamento da Release 02](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
 
 [Acompanhamento da Release 02](https://github.com/KarineValenca/avalia_mais/wiki/Acompanhamento-da-Release)
