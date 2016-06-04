@@ -26,4 +26,9 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | Horas por dia por pessoa | 2 |
 | Custo de Aquisições | ??? |
 | Custo de Recursos Humanos | R$ 10.710,00 |
-| BAC | R$ 10.710,00 + ??? |
+| Internet (2 meses) | R$ 180,00 |
+| Ambiente de Trabalho (2 meses) | R$ 10.710,00 |
+| Passagem Ônibus (30 dias) | R$ 1800,00|
+| Servidor Web (30 dias) | R$ 100,00 |
+| Materias de Escritório | R$ 150,00 |
+| BAC | R$ 15.340,00 |
