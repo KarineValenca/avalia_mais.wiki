@@ -24,7 +24,6 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | Tamanho do time (GPP + MDS) | 10 |
 | Total de dias a serem trabalhados | 35 |
 | Horas por dia por pessoa | 2 |
-| Custo de Aquisições | ??? |
 | Custo de Recursos Humanos | R$ 10.710,00 |
 | Internet (2 meses) | R$ 180,00 |
 | Ambiente de Trabalho (2 meses) | R$ 10.710,00 |
