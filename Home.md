@@ -19,3 +19,5 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 * [Sprint 2](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-2)
 * [Sprint 3](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-3)
 * [Sprint 4](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-4)
+
+###Custo Total (Release 01 + Release 02)
