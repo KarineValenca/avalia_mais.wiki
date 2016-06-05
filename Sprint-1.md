@@ -29,7 +29,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 ### BurnDown - PM
 
 ### Cobertura - Tracker
-![Cobertura]()
+![Cobertura](http://lappis.unb.br/redmine/attachments/download/4184/Cobertura.png)
 
 ### Análise Estática - Tracker
 ![Análise]()
