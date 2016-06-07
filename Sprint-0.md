@@ -24,6 +24,7 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 * Karine e Lucas
 
 ### Quadro de conhecimento - Scrum
+![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
 ### Custos - PM
 
@@ -40,3 +41,4 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 ![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
 
 ### Retrospectiva - Scrum
+![Retrospectiva](http://lappis.unb.br/redmine/attachments/download/4187/retrospectiva.jpg)
