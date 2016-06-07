@@ -21,6 +21,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 * Thiago e Lucas
 
 ### Quadro de conhecimento - Scrum
+![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
 ### Custos - PM
 
