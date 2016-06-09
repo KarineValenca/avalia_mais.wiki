@@ -6,15 +6,10 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
 
-##Custo Projeto
-###Release 01
-###Release 02
-###Total
-
 ##Colaboradores
 
 | Nome                         | Disciplina    | E-mail                              | GitHub           |
-| -----------------------------|:-------------:|:-----------------------------------:|:-----------------|
+| -----------------------------|-------------|:-----------------------------------:|:-----------------|
 | Rafael Akiyoshi Holsbach     | GPP           | rafael.akiyoshi@gmail.com           | @rafaelakiyoshi  |
 | Karine Santos Valença        | GPP           | valenca.karine@gmail.com            | @KarineValenca   |
 | Murilo Duarte Gonçalves      | GPP           | muriloduartegolcalves@hotmail.com   | @muriloduarte    |
