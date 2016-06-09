@@ -36,3 +36,4 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 ![Análise]()
 
 ### Retrospectiva - Scrum
+![Retrospectiva]()
