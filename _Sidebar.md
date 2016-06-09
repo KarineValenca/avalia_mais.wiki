@@ -10,7 +10,7 @@
 * [Relatórios Gerais](https://github.com/KarineValenca/avalia_mais/wiki/Relat%C3%B3rios-Gerais)
 * [Links](https://github.com/KarineValenca/avalia_mais/wiki/Links)
 
-#####**Sprints**
+######**Sprints**
 - [X]  [Sprint - 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
 - [X]  [Sprint - 1](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-1)
 - [ ]  [Sprint - 2](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-2)
