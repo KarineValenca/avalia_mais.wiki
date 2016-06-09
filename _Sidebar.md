@@ -1,6 +1,5 @@
 ![Avalia](https://camo.githubusercontent.com/73fb29a6e52ab37dbaa99107d46e1fb8a9116054/687474703a2f2f6c61707069732e756e622e62722f7265646d696e652f6174746163686d656e74732f646f776e6c6f61642f333731322f77696b692e706e67)
 
-### AVALIA+
 * [Home](https://github.com/KarineValenca/avalia_mais/wiki)
 
 **Release 01**
