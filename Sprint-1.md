@@ -36,4 +36,4 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 ![Análise]()
 
 ### Retrospectiva - Scrum
-![Retrospectiva]()
+![Retrospectiva](http://lappis.unb.br/redmine/attachments/download/4189/IMG_20160608_115347.png)
