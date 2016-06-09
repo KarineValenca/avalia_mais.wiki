@@ -10,3 +10,11 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 ###Release 01
 ###Release 02
 ###Total
+
+##Colaboradores
+
+| Nome          | Disciplina    | E-mail  |
+| ------------- |:-------------:| -----:  |
+| Rafael Akiyoshi Holsbach     | GPP | rafael.akiyoshi@gmail.com   |
+| Karine Santos Valença      | GPP      |   valenca.karine@gmail.com   |
+| Murilo Duarte Gonçalves | GPP      |    muriloduartegolcalves@hotmail.com   |
