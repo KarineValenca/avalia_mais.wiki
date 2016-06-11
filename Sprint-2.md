@@ -13,6 +13,7 @@
 ### Custos
 
 ### Velocity
+![velocity](http://lappis.unb.br/redmine/attachments/download/4204/velocity.png)
 
 ### BurnDown
 ![burndown](http://lappis.unb.br/redmine/attachments/download/4202/burndown2.png)
