@@ -24,10 +24,20 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 ![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
 ### Custos - PM
+* Valores Fixos
+![Valores_Fixos](http://lappis.unb.br/redmine/attachments/download/4190/custo_fixo.fw.png)
+
+*EVM - Custos
+![EVM1](http://lappis.unb.br/redmine/attachments/download/4196/custo-sprint1_1.png)
+![EVM2](http://lappis.unb.br/redmine/attachments/download/4198/custos_sprint1_2.png)
 
 ### Velocity - PM
+* Velocity
+![Velocity](http://lappis.unb.br/redmine/attachments/download/4199/velocity_sprint1.png)
 
 ### BurnDown - PM
+* BurnDown
+![Burndown](http://lappis.unb.br/redmine/attachments/download/4197/burndown_sprint1.png)
 
 ### Cobertura - Tracker
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4184/Cobertura.png)
