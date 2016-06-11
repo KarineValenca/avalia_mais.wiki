@@ -25,9 +25,10 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 
 ### Custos - PM
 * Valores Fixos
+
 ![Valores_Fixos](http://lappis.unb.br/redmine/attachments/download/4190/custo_fixo.fw.png)
 
-*EVM - Custos
+* EVM - Custos
 ![EVM1](http://lappis.unb.br/redmine/attachments/download/4196/custo-sprint1_1.png)
 ![EVM2](http://lappis.unb.br/redmine/attachments/download/4198/custos_sprint1_2.png)
 
