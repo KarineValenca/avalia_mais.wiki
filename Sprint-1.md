@@ -33,7 +33,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4184/Cobertura.png)
 
 ### Análise Estática - Tracker
-![Análise]()
+![Análise](http://lappis.unb.br/redmine/attachments/download/4193/complexidadesprint1.jpeg)
 
 ### Retrospectiva - Scrum
 ![Retrospectiva](http://lappis.unb.br/redmine/attachments/download/4189/IMG_20160608_115347.png)
