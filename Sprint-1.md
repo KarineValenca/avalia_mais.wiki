@@ -30,7 +30,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 
 * EVM - Custos
 ![EVM1](http://lappis.unb.br/redmine/attachments/download/4196/custo-sprint1_1.png)
-![EVM2](http://lappis.unb.br/redmine/attachments/download/4198/custos_sprint1_2.png)
+![EVM2](http://lappis.unb.br/redmine/attachments/download/4200/custos_sprint1_2.png)
 
 ### Velocity - PM
 * Velocity
