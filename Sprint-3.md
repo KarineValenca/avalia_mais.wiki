@@ -1,7 +1,7 @@
 ### Objetivos
 
 ### Historias
-![Histórias Sprint 03](http://lappis.unb.br/redmine/attachments/download/4207/teteeee.png)
+![Histórias Sprint 03](http://lappis.unb.br/redmine/attachments/download/4208/teteeee.png)
 
 ### Papéis
 
