@@ -19,6 +19,8 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 
 ### Quadro de conhecimento
 
+![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
+
 ### Custos
 
 ### Velocity
