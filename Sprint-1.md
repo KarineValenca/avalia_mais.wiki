@@ -34,7 +34,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 
 ### Velocity - PM
 * Velocity
-![Velocity](http://lappis.unb.br/redmine/attachments/download/4199/velocity_sprint1.png)
+![Velocity](http://lappis.unb.br/redmine/attachments/download/4215/velocity_sprint1.png)
 
 ### BurnDown - PM
 * BurnDown
