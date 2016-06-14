@@ -33,8 +33,8 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 
 * Variável
 
-![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4205/popo.png)
-![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4206/pqpqp.png)
+![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4219/pqpqpqpqpqpq.png)
+![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4218/popoooopop.png)
 
 ### Velocity - PM
 ![Velocity](http://lappis.unb.br/redmine/attachments/download/4183/velocity_sp0.png)
