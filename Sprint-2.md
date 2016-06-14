@@ -31,7 +31,7 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 ![velocity](http://lappis.unb.br/redmine/attachments/download/4204/velocity.png)
 
 ### BurnDown
-![burndown](http://lappis.unb.br/redmine/attachments/download/4202/burndown2.png)
+![burndown](http://lappis.unb.br/redmine/attachments/download/4214/02.png)
 
 ### Cobertura
 
