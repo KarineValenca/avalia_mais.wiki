@@ -38,7 +38,7 @@ A sprint 1 tem como objetivo trabalhar algumas histórias não entregues na spri
 
 ### BurnDown - PM
 * BurnDown
-![Burndown](http://lappis.unb.br/redmine/attachments/download/4211/burndown_sprint1.png)
+![Burndown](http://lappis.unb.br/redmine/attachments/download/4213/01.png)
 
 ### Cobertura - Tracker
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4184/Cobertura.png)
