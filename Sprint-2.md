@@ -17,6 +17,10 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 
 ### Pareamento
 
+* Vitor e Lucas
+* Julio e Thiago
+* Henrique Gesiel
+
 ### Quadro de conhecimento
 
 ![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
