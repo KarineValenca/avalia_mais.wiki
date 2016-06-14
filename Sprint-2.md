@@ -26,6 +26,8 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 ![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
 ### Custos
+![evm1] (http://lappis.unb.br/redmine/attachments/download/4217/EVM1.png)
+![evm2] (http://lappis.unb.br/redmine/attachments/download/4216/evm.png)
 
 ### Velocity
 ![velocity](http://lappis.unb.br/redmine/attachments/download/4204/velocity.png)
