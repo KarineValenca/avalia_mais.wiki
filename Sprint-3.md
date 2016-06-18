@@ -17,4 +17,6 @@
 
 ### Cobertura
 
+### Análise Estática
+
 ### Retrospectiva
