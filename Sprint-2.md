@@ -44,3 +44,5 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 ### Cobertura
 
 ### Retrospectiva
+
+![retrospectiva](http://lappis.unb.br/redmine/attachments/download/4220/20160616_095931.jpg)
