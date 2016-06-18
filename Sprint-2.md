@@ -1,6 +1,6 @@
 ### Objetivos
 
-A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anteriormente devido a testes funcionais. Assim, poucas histórias novas foram alocadas para essa sprint, e sendo estas de pontuação mais baixa. Entre elas temos as histórias de Criar FAQ, Editar Comentário e Denunciar Tópico.
+A sprint 2 teve por objetivo sanar a dívida de histórias não terminadas anteriormente devido a testes funcionais. Assim, poucas histórias novas foram alocadas para essa sprint, e sendo estas de pontuação mais baixa. Entre elas temos as histórias de Criar FAQ, Editar Comentário e Denunciar Tópico.
 
 ### Historias
 
