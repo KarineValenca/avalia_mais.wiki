@@ -7,7 +7,6 @@
 
 ##**Release 02**
 * [Planejamento](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
-* [Relatórios Gerais](https://github.com/KarineValenca/avalia_mais/wiki/Relat%C3%B3rios-Gerais)
 * [Links](https://github.com/KarineValenca/avalia_mais/wiki/Links)
 
 #####**Sprints**
