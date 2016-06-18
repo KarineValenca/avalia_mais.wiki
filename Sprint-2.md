@@ -43,6 +43,8 @@ A sprint 2 teve por objetivo sanar a dívida de histórias não terminadas anter
 
 ### Cobertura
 
+![Cobertura Sprint 02](http://lappis.unb.br/redmine/attachments/download/4221/Captura%20de%20tela%20de%202016-06-18%20140713.png)
+
 ### Análise Estática
 
 ### Retrospectiva
