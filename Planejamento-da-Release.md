@@ -16,6 +16,11 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 ## Cerimônias
 
 ## Custo
+
+![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4232/evm_4_1.png)
+![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
+
+![Significado](http://lappis.unb.br/redmine/attachments/download/4239/Sem%20t%C3%ADtulo.png)
 ### Variáveis para custo planejado
 
 | Variável | Valor |
