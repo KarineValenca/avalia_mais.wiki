@@ -11,17 +11,7 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | Sprint 4 | 7 dias    | 18/06/2016     | 25/06/2016 |
 
 ## Papéis
-![Papéis](http://lappis.unb.br/redmine/attachments/download/4170/papeis.png)
 
-## Cerimônias
-![Cerimonias](http://lappis.unb.br/redmine/attachments/download/4246/cerimonias.png)
-
-## Custo
-
-![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4232/evm_4_1.png)
-![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
-
-![Significado](http://lappis.unb.br/redmine/attachments/download/4239/Sem%20t%C3%ADtulo.png)
 ### Variáveis para custo planejado
 
 | Variável | Valor |
@@ -37,3 +27,15 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | Servidor Web (30 dias) | R$ 100,00 |
 | Materias de Escritório | R$ 150,00 |
 | BAC | R$ 15.340,00 |
+
+![Papéis](http://lappis.unb.br/redmine/attachments/download/4170/papeis.png)
+
+## Cerimônias
+![Cerimonias](http://lappis.unb.br/redmine/attachments/download/4246/cerimonias.png)
+
+## Custo
+
+![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4232/evm_4_1.png)
+![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
+
+![Significado](http://lappis.unb.br/redmine/attachments/download/4239/Sem%20t%C3%ADtulo.png)
