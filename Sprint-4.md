@@ -41,5 +41,6 @@ Nenhuma história de usuário nova foi introduzida nesta sprint, apenas históri
 ![burndown](http://lappis.unb.br/redmine/attachments/download/4238/burndown.png)
 
 ### Cobertura
+![cobertura](http://lappis.unb.br/redmine/attachments/download/4247/coberturafinal.png)
 
 ### Análise Estática - Tracker
