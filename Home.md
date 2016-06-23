@@ -10,7 +10,9 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 
 ####Planejamento de Funcionalidades
 
-As funcionalidades planejadas de forma geral, tiveram a sua conclusão e um bom andamento na implementação. Contudo a Release 02 do projeto foi planejada com 5 sprints, e com o decorrer das eventualidades do semestre foi necessário diminuir o tamanho da 5ª sprint, que foi quebrada ao meio. Assim, 13 pontos de funcionalidade foram comprometidos na implementação, esses pontos são correspondentes a, "Editar FAQ da empresa", "Excluir FAQ da empresa" e "Denunciar Empresa".
+As funcionalidades planejadas de forma geral, tiveram a sua conclusão e um bom andamento na implementação, durante as releases.Considerações sobre qualidade de código e projeto, além de princípios metodológicos foram mantidos durante todo o projeto, trazendo respectivamente seus valores.
+
+Contudo, a Release 02 do projeto foi planejada com 5 sprints de 1 semana, e com o decorrer das eventualidades do semestre foi necessário diminuir o tamanho da 5ª sprint, que foi quebrada ao meio. Assim, 13 pontos planejados de funcionalidade foram comprometidos na implementação, esses pontos são de: "Editar FAQ da empresa", "Excluir FAQ da empresa" e "Denunciar Empresa".
 
 ####Custo Total do Projeto:
 
