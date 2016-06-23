@@ -36,6 +36,8 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 ![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4219/pqpqpqpqpqpq.png)
 ![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4218/popoooopop.png)
 
+![Significado](https://github.com/fga-gpp-mds/2016.1-avalia_mais/wiki)
+
 ### Velocity - PM
 ![Velocity](http://lappis.unb.br/redmine/attachments/download/4183/velocity_sp0.png)
 
