@@ -1,6 +1,6 @@
 ![Avalia+](http://lappis.unb.br/redmine/attachments/download/3712/wiki.png)
 
-O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamações e avaliações dos consumidores brasileiros em uma aplicação web. Nesta, o usuário poderá avaliar empresas e registrar a sua para ver a visibilidade dela no mercado pelos seus clientes. Haverá também a possibilidade de encontrar soluções aos problemas mais comuns de cada empresa, e poder consultar um FAQ. Abaixo está explícito todo os componentes de gerência e desenvolvimento do projeto.
+O projeto denominado de AVALIA+, foi desenvolvido no 1º semestre de 2016, por alunos do curso de Engenharia de Software na Universidade de Brasília (UnB) - FGa, e engloba em seu escopo as principais reclamações e avaliações dos consumidores brasileiros em uma aplicação web. Nesta, o usuário poderá avaliar empresas e registrar a sua para ver a visibilidade dela no mercado pelos seus clientes. Haverá também a possibilidade de encontrar soluções aos problemas mais comuns de cada empresa, e poder consultar um FAQ. Abaixo está explícito todo os componentes de gerência e desenvolvimento do projeto.
 
 ##Release 01
 
@@ -10,9 +10,11 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 
 ####Planejamento de Funcionalidades
 
-As funcionalidades planejadas de forma geral, tiveram a sua conclusão e um bom andamento na implementação, durante as releases.Considerações sobre qualidade de código e projeto, além de princípios metodológicos foram mantidos durante todo o projeto, trazendo respectivamente seus valores.
+As funcionalidades planejadas, tiveram de forma geral a sua conclusão e um bom andamento na implementação, durante as releases. Considerações sobre qualidade de código e projeto, além de princípios metodológicos foram mantidos durante todo o projeto, trazendo respectivamente seus valores. Erros de planejamento aconteceram e já eram esperados, dada a inexperiência dos membros da equipe, mas foram mitigados ao longo das releases, e isso pode ser visto claramente em nossos gráficos de custo.
 
-Contudo, a Release 02 do projeto foi planejada com 5 sprints de 1 semana, e com o decorrer das eventualidades do semestre foi necessário diminuir o tamanho da 5ª sprint, que foi quebrada ao meio. Assim, 13 pontos planejados de funcionalidade foram comprometidos na implementação, esses pontos são de: "Editar FAQ da empresa", "Excluir FAQ da empresa" e "Denunciar Empresa".
+Percebemos a importância de trabalhar em equipe, e percebemos como a equipe abraçou a ideia do projeto e gostou de trabalhar integrada, deste projeto temos a certeza que além de um bom produto,longas amizades foram geradas.
+
+Agradecemos aos monitores,Vinícius Bandeira, João Henrique e Thaiane Braga, que se fizeram presentes e disponíveis durante todo o projeto, e os parabenizamos pelo comprometimento e segurança em nosso equipe e trabalho. Agradecemos também à professora Carla Silva pela disponibilidade constante, pela percepção da importancia de se debater todas as questões da disciplina, e por fazer dessa disciplina um jogo aberto e sem padrão estritamente definido, onde tudo pode ser feito mas tudo deve ser fundamentado. Com isso encerramos esse semestre na certeza que todo esse cenário contribuiu para a constituição de nosso saber e do nosso senso crítico tanto com relação a Engenharia de Software quanto com valores para a vida.
 
 ####Custo Total do Projeto:
 
