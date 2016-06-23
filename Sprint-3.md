@@ -37,6 +37,7 @@ A sprint 3 teve por objetivo implementar as histórias de alto valor para o clie
 ![Velocity] (http://lappis.unb.br/redmine/attachments/download/4243/velocity_sprint3.png)
 
 ### BurnDown
+![Burndown] (http://lappis.unb.br/redmine/attachments/download/4244/burndown_sprint3.png)
 
 ### Cobertura
 ![Cobertura] (http://lappis.unb.br/redmine/attachments/download/4234/coverage.png)
