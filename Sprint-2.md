@@ -35,6 +35,8 @@ A sprint 2 teve por objetivo sanar a dívida de histórias não terminadas anter
 ![evm1](http://lappis.unb.br/redmine/attachments/download/4217/EVM1.png)
 ![evm2](http://lappis.unb.br/redmine/attachments/download/4216/evm.png)
 
+![Significado](http://lappis.unb.br/redmine/attachments/download/4239/Sem%20t%C3%ADtulo.png)
+
 ### Velocity
 ![velocity](http://lappis.unb.br/redmine/attachments/download/4204/velocity.png)
 
