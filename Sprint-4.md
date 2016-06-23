@@ -19,8 +19,10 @@
 ![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
 
 ### Velocity
+![velocity](http://lappis.unb.br/redmine/attachments/download/4237/0202.png)
 
 ### BurnDown
+![burndown](http://lappis.unb.br/redmine/attachments/download/4238/burndown.png)
 
 ### Cobertura
 
