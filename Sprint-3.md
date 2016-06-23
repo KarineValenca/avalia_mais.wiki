@@ -28,8 +28,7 @@ A sprint 3 teve por objetivo implementar as histórias de alto valor para o clie
 ### BurnDown
 
 ### Cobertura
-![Cobertura] (http://lappis.unb.br/redmine/attachments/download/4230/Captura%20de%20tela%20de%202016-06-23%2011_22_02.png)
+![Cobertura] (http://lappis.unb.br/redmine/attachments/download/4234/coverage.png)
 ### Análise Estática
 
 ### Retrospectiva
-![Retro](http://lappis.unb.br/redmine/attachments/download/4231/retro.png)
