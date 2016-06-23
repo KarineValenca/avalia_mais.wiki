@@ -19,7 +19,7 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 
 ## Custo
 
-####* Variáveis para custo planejado
+####*Variáveis para custo planejado
 
 | Variável | Valor |
 | ----- | ----- |
