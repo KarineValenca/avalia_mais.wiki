@@ -1,6 +1,6 @@
 ![Avalia](http://lappis.unb.br/redmine/attachments/download/3713/repositorio1.png)
 
-* [Home](https://github.com/KarineValenca/avalia_mais/wiki)
+* [Home](https://github.com/KarineValenca/avalia_mais/wiki/In%C3%ADcio)
 
 ##**☑ Release 01**
 * [Wiki Redmine UnB - FGa](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
