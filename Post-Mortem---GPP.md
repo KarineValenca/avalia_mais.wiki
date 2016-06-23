@@ -15,3 +15,4 @@ O Postmortem tem como objetivo registrar os elementos que o grupo considerou de 
 | Descrição | Impacto |
 |------------|--------|
 | Subestimação das histórias | As histórias foram subestimadas no início, e foram alocadas muitas histórias em uma sprint, conseguindo entregar apenas poucas por completo. |
+| Testes | Os testes foram inicialmente negligenciados e por isso demorou bastante para completar histórias, pois estas só eram aceitas se possuíssem 90% de cobertura de teste |
