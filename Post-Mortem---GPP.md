@@ -5,6 +5,7 @@ O Postmortem tem como objetivo registrar os elementos que o grupo considerou de 
 ## Elementos de Sucesso
 
 | Descrição | Benefício |
+|------------|--------|
 | Equipe Motivada | Com uma equipe motivada era possível responder mais eficientemente contra os problemas que surgiram durante o projeto, sempre buscando um produto de qualidade |
 | Preocupação com a qualidade | A Equipe sempre visou um produto com qualidade para o usuário final, principalmente em quesitos de usabilidade, o que gerou um produto agradável e de qualidade |
 | Estudo do EVM | A equipe de GPP buscou entender o EVM desde o início, conseguindo desenvolver um rapidamente e utilizar ele para gerenciar o projeto. |
@@ -12,4 +13,5 @@ O Postmortem tem como objetivo registrar os elementos que o grupo considerou de 
 ## Elementos de Falha
 
 | Descrição | Impacto |
+|------------|--------|
 | Subestimação das histórias | As histórias foram subestimadas no início, e foram alocadas muitas histórias em uma sprint, conseguindo entregar apenas poucas por completo. |
