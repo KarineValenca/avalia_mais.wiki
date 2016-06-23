@@ -5,7 +5,7 @@ A sprint 0 teve como objetivo conhecer a produtividade do time, visto que um tim
 As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Criar Enquete, Visualizar Ranking, Solicitar Vínculo.**
 
 
-### Historias - PO
+### Historias
 ![Historias](http://lappis.unb.br/redmine/attachments/download/4179/backlog_sprint_0.png)
 
 ### Papéis - Scrum
@@ -17,16 +17,16 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 | Murilo | Product Manager    |
 | MDS | developers |
 
-### Pareamento - Scrum
+### Pareamento
 * Vitor e Thiago
 * Júlio e Gesiel
 * Murilo e Henrique
 * Karine e Lucas
 
-### Quadro de conhecimento - Scrum
+### Quadro de conhecimento
 ![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
-### Custos - PM
+### Custos
 * Fixo 
 
 ![Custo Fixo](http://lappis.unb.br/redmine/attachments/download/4190/custo_fixo.fw.png)
@@ -38,17 +38,17 @@ As features estimadas para serem queimadas na sprint 0 são: **Criar Tópico, Cr
 
 ![Significado](http://lappis.unb.br/redmine/attachments/download/4239/Sem%20t%C3%ADtulo.png)
 
-### Velocity - PM
+### Velocity
 ![Velocity](http://lappis.unb.br/redmine/attachments/download/4183/velocity_sp0.png)
 
-### BurnDown - PM
+### BurnDown
 ![Burndown](http://lappis.unb.br/redmine/attachments/download/4212/00.png)
 
-### Cobertura - Tracker
+### Cobertura
 ![Cobertura](http://lappis.unb.br/redmine/attachments/download/4172/cobertura.jpeg)
 
-### Análise Estática - Tracker
+### Análise Estática
 ![Análise](http://lappis.unb.br/redmine/attachments/download/4174/analise.jpeg)
 
-### Retrospectiva - Scrum
+### Retrospectiva
 ![Retrospectiva](http://lappis.unb.br/redmine/attachments/download/4187/retrospectiva.jpg)
