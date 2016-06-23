@@ -42,4 +42,4 @@ Nenhuma história de usuário nova foi introduzida nesta sprint, apenas históri
 
 ### Cobertura
 
-### Retrospectiva
+### Análise Estática - Tracker
