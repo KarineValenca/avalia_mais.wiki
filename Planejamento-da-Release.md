@@ -14,6 +14,7 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 ![Papéis](http://lappis.unb.br/redmine/attachments/download/4170/papeis.png)
 
 ## Cerimônias
+![Cerimonias](http://lappis.unb.br/redmine/attachments/download/4246/cerimonias.png)
 
 ## Custo
 
