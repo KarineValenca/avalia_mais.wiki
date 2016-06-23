@@ -12,6 +12,13 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 
 ## Papéis
 
+![Papéis](http://lappis.unb.br/redmine/attachments/download/4170/papeis.png)
+
+## Cerimônias
+![Cerimonias](http://lappis.unb.br/redmine/attachments/download/4246/cerimonias.png)
+
+## Custo
+
 ### Variáveis para custo planejado
 
 | Variável | Valor |
@@ -28,12 +35,6 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | Materias de Escritório | R$ 150,00 |
 | BAC | R$ 15.340,00 |
 
-![Papéis](http://lappis.unb.br/redmine/attachments/download/4170/papeis.png)
-
-## Cerimônias
-![Cerimonias](http://lappis.unb.br/redmine/attachments/download/4246/cerimonias.png)
-
-## Custo
 
 ![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4232/evm_4_1.png)
 ![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
