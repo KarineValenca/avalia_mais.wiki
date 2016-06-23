@@ -14,9 +14,9 @@ A sprint 3 teve por objetivo implementar as histórias de alto valor para o clie
 | MDS | developers |
 
 ### Pareamento
-Júlio e Lucas
-Thiago e Henrique
-Vitor e Gesiel
+* Júlio e Lucas
+* Thiago e Henrique
+* Vitor e Gesiel
 
 ### Quadro de conhecimento
 ![Quadro de Pareamento] (https://camo.githubusercontent.com/b9405261596678af60e234b717654ed03d91b6a6/687474703a2f2f6c61707069732e756e622e62722f7265646d696e652f6174746163686d656e74732f646f776e6c6f61642f343138362f636f6e686563696d656e746f2e6a7067)
