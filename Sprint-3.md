@@ -32,3 +32,4 @@ A sprint 3 teve por objetivo implementar as histórias de alto valor para o clie
 ### Análise Estática
 ![metric_fu] (http://lappis.unb.br/redmine/attachments/download/4240/metrics_fu01.png)
 ### Retrospectiva
+![Retrospectiva](http://lappis.unb.br/redmine/attachments/download/4231/retro.png)
