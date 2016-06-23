@@ -8,6 +8,10 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 
 ##Encerramento do Projeto
 
+####Planejamento de Funcionalidades
+
+As funcionalidades planejadas de forma geral, tiveram a sua conclusão e um bom andamento na implementação. Contudo a Release 02 do projeto foi planejada com 5 sprints, e com o decorrer das eventualidades do semestre foi necessário diminuir o tamanho da 5ª sprint, que foi quebrada ao meio. Assim, 13 pontos de funcionalidade foram comprometidos na implementação, esses pontos são correspondentes a, "Editar FAQ da empresa", "Excluir FAQ da empresa" e "Denunciar Empresa".
+
 ####Custo Total do Projeto:
 
 Esse custo engloba: Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório.
