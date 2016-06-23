@@ -19,7 +19,7 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 
 ## Custo
 
-#### * Variáveis para custo planejado
+####* Variáveis para custo planejado
 
 | Variável | Valor |
 | ----- | ----- |
@@ -36,7 +36,7 @@ A Release 2 do projeto avalia+ contemplará de um total de 5 sprints, sendo elas
 | BAC | R$ 15.340,00 |
 
 
-### * Custo final release 02
+###* Custo final release 02
 
 ![Custo Variável P1](http://lappis.unb.br/redmine/attachments/download/4232/evm_4_1.png)
 ![Custo Variável P2](http://lappis.unb.br/redmine/attachments/download/4233/evm_4_2.png)
