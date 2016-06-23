@@ -30,5 +30,5 @@ A sprint 3 teve por objetivo implementar as histórias de alto valor para o clie
 ### Cobertura
 ![Cobertura] (http://lappis.unb.br/redmine/attachments/download/4234/coverage.png)
 ### Análise Estática
-
+![metric_fu] (http://lappis.unb.br/redmine/attachments/download/4240/metrics_fu01.png)
 ### Retrospectiva
