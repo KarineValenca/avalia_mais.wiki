@@ -1,5 +1,8 @@
 ### Objetivos
 
+Melhorar a qualidade do produto de software através de refatorações de código, escrita de mais testes para aumentar a cobertura e melhorias de design de algumas views importantes para a aplicação.
+Nenhuma história de usuário nova foi introduzida nesta sprint, apenas histórias técnicas.
+
 ### Historias
 ![Backlog da Sprint] (http://lappis.unb.br/redmine/attachments/download/4235/ts_backlog.png)
 ### Papéis
