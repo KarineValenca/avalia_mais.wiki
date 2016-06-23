@@ -3,10 +3,21 @@
 ### Historias
 ![Backlog da Sprint] (http://lappis.unb.br/redmine/attachments/download/4235/ts_backlog.png)
 ### Papéis
+| Nome       | Papel |
+|------------|--------|
+| Rafael | Scrum Master    |
+| Iago | Product Owner    |
+| Karine | Project Tracker    |
+| Murilo | Product Manager    |
+| MDS | developers |
 
 ### Pareamento
+* Lucas e Henrique
+* Vitor e Julio
+* Tiago e Gesiel
 
 ### Quadro de conhecimento
+![Conhecimento](http://lappis.unb.br/redmine/attachments/download/4186/conhecimento.jpg)
 
 ### Custos
 * Fixo 
